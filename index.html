@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Friendly Bot</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts for a readable, friendly look -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Main Chat UI Container -->
+        <main class="chat-wrapper glass-panel">
+            
+            <!-- Header section -->
+            <header class="chat-header">
+                <div class="bot-info">
+                    <div class="avatar-container">
+                        <img src="https://api.dicebear.com/7.x/bottts/svg?seed=Felix&backgroundColor=b6e3f4" alt="Bot Avatar" class="bot-avatar">
+                        <span class="status-dot"></span>
+                    </div>
+                    <div class="text-info">
+                        <h1>Friendly Bot</h1>
+                        <p>Always here to help! ✨</p>
+                    </div>
+                </div>
+                <button id="theme-toggle" class="icon-btn" aria-label="Toggle dark mode" title="Toggle dark mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </header>
+
+            <!-- Messages area -->
+            <div class="chat-history" id="chat-history" aria-live="polite">
+                <!-- Welcome Message -->
+                <div class="message bot-message">
+                    <img src="https://api.dicebear.com/7.x/bottts/svg?seed=Felix&backgroundColor=b6e3f4" alt="Bot" class="msg-avatar">
+                    <div class="msg-content">
+                        <p>Hi there! 👋 I'm Friendly Bot. How can I help you today?</p>
+                        <span class="timestamp">Just now</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Input area -->
+            <footer class="chat-input-area">
+                <form id="chat-form" class="input-form">
+                    <input type="text" id="user-input" class="message-input" placeholder="Type your message here..." autocomplete="off" aria-label="Chat input">
+                    <button type="submit" class="send-btn" aria-label="Send message">
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </footer>
+
+        </main>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
